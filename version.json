@@ -3,9 +3,9 @@
   "execution_id": "6030960702128128",
   "hash-linux-x64": "sha256-2bpA/8ZzPGzhnOUuPcuSw1RQWowg8dp1OLENZZHKKDk=",
   "hash-linux-arm64": "sha256-/n3aXiVqsyPEtXrvwOai3kYu/zdnbV74BCKK+4KJzgM=",
-  "cli_version": "1.5.31",
-  "cli-url-linux-x64": "https://storage.googleapis.com/antigravity-public/antigravity-cli/1.5.31-6688508300099584/linux-x64/cli_linux_x64.tar.gz",
-  "cli-url-linux-arm64": "https://storage.googleapis.com/antigravity-public/antigravity-cli/1.5.31-6688508300099584/linux-arm/cli_linux_arm64.tar.gz",
-  "hash-cli-linux-x64": "sha256-Wqi371/pxdAIv87rnbatlRn1pL5LMtFXEeWZHpE40HY=",
-  "hash-cli-linux-arm64": "sha256-ghqo7TP8SUtT8Xixp3tvuem7tP0/nkHqMvtt7Rm+TQg="
+  "cli_version": "1.5.32",
+  "cli-url-linux-x64": "https://storage.googleapis.com/antigravity-public/antigravity-cli/1.5.32-6473668667244544/linux-x64/cli_linux_x64.tar.gz",
+  "cli-url-linux-arm64": "https://storage.googleapis.com/antigravity-public/antigravity-cli/1.5.32-6473668667244544/linux-arm/cli_linux_arm64.tar.gz",
+  "hash-cli-linux-x64": "sha256-4n6+UEng3THV1zQKwCN14VysyJLoeQUDQ60kRv+zWls=",
+  "hash-cli-linux-arm64": "sha256-gWRdN3O1jkehcrcUEQzIasmP81M9YL1habc2I0gX+jI="
 }
