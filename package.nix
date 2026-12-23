@@ -106,7 +106,11 @@ let
       cp -r Antigravity-*/* $out/lib/antigravity/
 
       # Expose only the main binary
-      makeWrapper $out/lib/antigravity/antigravity $out/bin/antigravity
+      if [ -x "$out/lib/antigravity/antigravity-app" ]; then
+        makeWrapper $out/lib/antigravity/antigravity-app $out/bin/antigravity
+      else
+        makeWrapper $out/lib/antigravity/antigravity $out/bin/antigravity
+      fi
 
       # Install icon if present in the tarball
       for size in 16 24 32 48 64 128 256 512; do
